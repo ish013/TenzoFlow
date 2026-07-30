@@ -2,6 +2,8 @@
 
 This turns the original static mockup into a real working app:
 
+📹 **Demo Video:** [Watch on Google Drive](https://drive.google.com/file/d/1aF8OQ025Cmqk3Vl8L3phvJX41K7QLajb/view)
+
 - **Dashboard** — stats computed live from the database (no hardcoded numbers)
 - **Settings** — Gemini API key (encrypted at rest), concurrency, theme, log retention — all persisted in a real database
 - **Gemini Workspace** — "Launch Agent" triggers a real agent: Gemini decides actions (navigate / click / type / extract / finish) via function calling, and a headless Playwright browser executes them. Steps stream live to the console over a WebSocket and are saved to the database.
